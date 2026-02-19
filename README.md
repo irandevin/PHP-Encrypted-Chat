@@ -4,12 +4,6 @@
 
 🔗 [https://github.com/irandevin/PHP-Encrypted-Chat](https://github.com/irandevin/PHP-Encrypted-Chat)
 
-### Screenshots / تصاویر
-
-![image-1.jpg](image-1.jpg)
-
-![image-2.jpg](image-2.jpg)
-
 ---
 
 ## Overview / معرفی
@@ -133,4 +127,5 @@ The server stores only encrypted payloads and supports **auto‑delete timers** 
 Choose a license and put it here (MIT, GPL, etc.).
 
 نوع لایسنس مدنظرتان (مثل MIT یا GPL) را اینجا قرار دهید.
+
 
